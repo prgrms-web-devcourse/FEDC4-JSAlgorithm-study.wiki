@@ -7,3 +7,4 @@ Welcome to the FEDC4-JSAlgorithm-study wiki!
 * [5주차](https://github.com/prgrms-web-devcourse/FEDC4-JSAlgorithm-study/wiki/5%EC%A3%BC%EC%B0%A8)
 * [6주차](https://github.com/prgrms-web-devcourse/FEDC4-JSAlgorithm-study/wiki/6%EC%A3%BC%EC%B0%A8)
 * [7주차](https://github.com/prgrms-web-devcourse/FEDC4-JSAlgorithm-study/wiki/7%EC%A3%BC%EC%B0%A8)
+* [8주차](https://github.com/prgrms-web-devcourse/FEDC4-JSAlgorithm-study/wiki/8%EC%A3%BC%EC%B0%A8)
